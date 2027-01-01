@@ -18,5 +18,14 @@ sur les fondamentaux de la programmation Python.
 - Gestion de versions : Git et GitHub
 - Format des notebooks : .ipynb
 
+## Objectifs d'apprentissage
+Ce portfolio me permet de développer mes compétences en :
+
+- Programmation Python
+- Analyse de données
+- Programmation orientée objet
+- Manipulation de fichiers CSV
+- Utilisation de GitHub
+
 ## Auteur
 Aboubacar Fatoumata Camara
